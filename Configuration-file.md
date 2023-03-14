@@ -112,7 +112,7 @@ Every node groups needs these parameters:
 | `Prefix`  | String | **required** | Prefix of the node group, passed to output generators. Individual devices will have an increasing number appended. If the node group's `Prefix` is `a`, then the devices will be named `a1`, `a2`, ... |
 | `NoNodes` | Int | `1` | Number of individual nodes in this group. |
 | `NodesType` | String | `PC` | The type of the nodes. Possible values are `Router` and `PC`. |
-| `Networks` | Array of Strings | Names of the networks the nodes should be attached to. |
+| `Networks` | Array of Strings | `[]` | Names of the networks the nodes should be attached to. |
 | `MovementModel` | String | `Static`| Model of the movement. Possible values are (case-insensitive): `Static`, `RandomWaypoint`, `SWIM`, `SLAW`, `SMOOTH`. |
 
 If you use `RandomWaypoint` as a movement model, these parameters can also be specified.
@@ -145,7 +145,7 @@ If you use `SLAW` (SLAW: Self-similar Least Action Walk) as a movement model, th
 | `DistanceWeight` | Float | `3.0` | Distance weight used by LATP algorithm. |
 | `ClusteringRange` | Float | `50.0` | Clustering range in meters. |
 | `ClusterRatio` | Int | `3` | Cluster ratio as divisor (ratio is then 1/divisor). |
-| `WaypointRatio` | Int | 5` | Waypoint ratio as divisor (ratio is then 1/divisor). |
+| `WaypointRatio` | Int | `5` | Waypoint ratio as divisor (ratio is then 1/divisor). |
 
 If you use `SWIM` (SWIM: Small World In Motion) as a movement model, these parameters can also be specified.
 | parameter | type | default |
