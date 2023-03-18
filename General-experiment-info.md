@@ -1,3 +1,4 @@
+# Parameters
 | parameter | type | default | role |
 | --------- | ---- | ------- | ---- |
 | `Name`    | String | `Experiment` | Name of the experiment. Used for output folder and passed to output generators such as CORE or The ONE. |
@@ -9,7 +10,7 @@
 | `WorldSize.Height` | UInt | `750` | Height of the experiment world in pixels. |
 | `WorldSize.Width` | UInt | `1000` | Width of the experiment world in pixels. |
 
-For example:
+# Example
 ```TOML
 Name = 'Testing Experiment'
 Runs = 5
