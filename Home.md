@@ -14,4 +14,4 @@ The file used for loading your experiment has to follow [TOML syntax](https://to
 All keys are case-insensitive. Therefore, e.g. `Name = "Test"` and `name = "Test"` have the same effect. Wherever you do not specify a value, the default value is applied. If you enable debug logging (by adding the `-d` flag) you can see, which fields are concerned.
 
 ## Examples
-You can find some examples from minimal to exceedingly complex in the [examples](https://github.com/stg-tud/bp2022_netlab/examples) folder.
+You can find some examples from minimal to exceedingly complex in the [examples](https://github.com/stg-tud/bp2022_netlab/main/examples) folder.
