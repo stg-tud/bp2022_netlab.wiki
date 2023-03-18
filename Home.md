@@ -1,6 +1,6 @@
 # Welcome to netlab!
 
-This page's aim is to make you familiar with the syntax used for creating your experiment in netlab. For information on how to **install** netlab, please see our [README.md](https://github.com/stg-tud/bp2022_netlab/blob/main/README.md). If you want to **contribute**, please have a look at [CONTRIBUTE.md](https://github.com/stg-tud/bp2022_netlab/blob/main/CONTRIBUTE.md) for information on how to do that and how the code is structured.
+This page's aim is to make you familiar with the syntax used for creating your experiment in netlab. For information on how to **install** netlab, please see our [README.md](https://github.com/stg-tud/bp2022_netlab/blob/main/README.md). If you want to **contribute**, please have a look at [CONTRIBUTE.md](https://github.com/stg-tud/bp2022_netlab/blob/main/CONTRIBUTING.md) for information on how to do that and how the code is structured.
 
 netlab is here to make your life a lot easier. Thus we tried to keep creating new experiments as simple and intuitive as possible. With that in mind, some specialized parameters might be missing in our syntax – feel free to give us feedback or open an issue or PR if you think they should be added.
 
