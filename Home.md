@@ -6,10 +6,10 @@ netlab is here to make your life a lot easier. Thus we tried to keep creating ne
 
 ## Structure
 The file used for loading your experiment has to follow [TOML syntax](https://toml.io/en/). Generally speaking, it is divided in these parts. To keep the documentation compact, they all have their own sub-pages with detailed explaination and examples.
-1. [general experiment info](experiment) (such as name, run time, etc.)
-2. [networks](networks)
-3. [node groups](nodegroups)
-4. [event generators](eventgenerators)
+1. [general experiment info](General-experiment-info) (such as name, run time, etc.)
+2. [networks](Networks)
+3. [node groups](Node-Groups)
+4. [event generators](Event-Generators)
 
 All keys are case-insensitive. Therefore, e.g. `Name = "Test"` and `name = "Test"` have the same effect. Wherever you do not specify a value, the default value is applied. If you enable debug logging (by adding the `-d` flag) you can see, which fields are concerned.
 
