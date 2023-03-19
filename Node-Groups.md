@@ -11,14 +11,14 @@ Every node groups needs these parameters:
 | `MovementModel` | String | `Static`| Model of the movement. Possible values are (case-insensitive): `Static`, `RandomWaypoint`, `SWIM`, `SLAW`, `SMOOTH`. |
 
 ## `RandomWaypoint`
-If you use `RandomWaypoint` as a movement model, these parameters can also be specified.
+If you use `RandomWaypoint` as a movement model, these parameters can also be specified. Please note that these parameters are only applied to CORE/coreemu-lab, The ONE uses its own Random Waypoint implementation.
 | parameter | type | default | role |
 | --------- | ---- | ------- | ---- |
 | `MinSpeed` | Int | `1` | Minimum speed of movement. |
 | `MaxSpeed` | Int | `5` | Maximum speed of movement. |
 | `MaxPause` | Int | `3600` | Maximum pause between movements of one node. |
 
-<!---
+<!--- This is preparation for when bonnmotion_additional_movement_patterns is merged.
 ## `SMOOTH`
 If you use `SMOOTH` as a movement model, these parameters can also be specified.
 | parameter | type | default | role |
