@@ -18,6 +18,7 @@ If you use `RandomWaypoint` as a movement model, these parameters can also be sp
 | `MaxSpeed` | Int | `5` | Maximum speed of movement. |
 | `MaxPause` | Int | `3600` | Maximum pause between movements of one node. |
 
+<!---
 ## `SMOOTH`
 If you use `SMOOTH` as a movement model, these parameters can also be specified.
 | parameter | type | default | role |
@@ -54,6 +55,7 @@ If you use `SWIM` (SWIM: Small World In Motion) as a movement model, these param
 | `NodeSpeedMultiplier` | Float | `1.5` |
 | `WaitingTimeExponent` | Float | `1.55` |
 | `WaitingTimeUpperBound` | Float | `100.0` |
+-->
 
 # Example
 ```TOML
