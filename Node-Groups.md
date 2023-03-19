@@ -8,7 +8,8 @@ Every node groups needs these parameters:
 | `NoNodes` | Int | `1` | Number of individual nodes in this group. |
 | `NodesType` | String | `PC` | The type of the nodes. Possible values are `Router` and `PC`. |
 | `Networks` | Array of Strings | `[]` | Names of the networks the nodes should be attached to. |
-| `MovementModel` | String | `Static`| Model of the movement. Possible values are (case-insensitive): `Static`, `RandomWaypoint`, `SWIM`, `SLAW`, `SMOOTH`. |
+| `MovementModel` | String | `Static`| Model of the movement. Possible values are (case-insensitive): `Static`, `RandomWaypoint`. <!-- , `SWIM`, `SLAW`, `SMOOTH`. --> |
+| `Position.X`, `Position.Y` | Int | *automatically generated* | The coordinates of node group. In CORE/coreemu-lab, all nodes of that group will be placed at this specific position. In The ONE, the position is used as `clusterCenter`. |
 
 ## `RandomWaypoint`
 If you use `RandomWaypoint` as a movement model, these parameters can also be specified. Please note that these parameters are only applied to CORE/coreemu-lab, The ONE uses its own Random Waypoint implementation.
