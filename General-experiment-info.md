@@ -9,7 +9,7 @@
 | `Warmup` | UInt | `0` | Warm up time of the experiment in seconds. |
 | `WorldSize.Height` | UInt | `750` | Height of the experiment world in pixels. |
 | `WorldSize.Width` | UInt | `1000` | Width of the experiment world in pixels. |
-| `Automator` | String | `""` | A file name of a coreemu-lab automator pattern. Leave empty if you don't want to use that feature. |
+| `Automator` | String | `""` | A file name of a coreemu-lab automator pattern. Leave empty if you don't want to use that feature. The file is expected inside the current working directory. |
 
 # Example
 ```TOML
